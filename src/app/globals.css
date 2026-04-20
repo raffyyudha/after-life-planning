@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Matter';
+  src: url('https://ext.same-assets.com/2610836253/3477371032.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Matter';
+  src: url('https://ext.same-assets.com/2610836253/1940412054.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nib';
+  src: url('https://ext.same-assets.com/2610836253/3578757938.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+  --cream: #f3efeb;
+  --dark-green: #485147;
+  --mauve: #b89692;
+  --brown: #785e53;
+  --gold: #b4944d;
+  --peach: #ffcaa4;
+  --dusty-rose: #bba2a4;
+}
+
+body {
+  font-family: 'Matter', sans-serif;
+  background-color: var(--cream);
+  color: #333;
+}
+
+.font-nib {
+  font-family: 'Nib', serif;
+}
+
+.font-matter {
+  font-family: 'Matter', sans-serif;
+}
